@@ -50,14 +50,7 @@ Estructura:
 * `docs: actualizar el README con diagramas de arquitectura`
 * `chore(deps): actualizar Entity Framework Core a la versión más reciente`
 
-## 🚀 3. Flujo de Trabajo (El Día a Día)
-1. Asegúrate de estar en la última versión: `git checkout main` y `git pull`.
-2. Crea tu rama de trabajo: `git checkout -b feature/mi-funcionalidad`.
-3. Escribe tu código y haz commits atómicos siguiendo la convención.
-4. Sube tu rama al servidor: `git push origin feature/mi-funcionalidad`.
-5. Una vez confirmado por todos, en su defecto la mayoría, se realiza el merge (con sus repectivos trabajos de saniamiento).
-
-## 3. Flujo Inicial
+## 🚀 3. Flujo de Trabajo
 1. Clonas el repositorio de desarrollo. En caso de no existir debes de crearlo con la estructura `<nombre-repositorio>-dev`.
 2. Creas tu rama de trabajo: `git checkout -b <tipo>(<scope opcional>)/<nombre>`.
 3. Escribe tu código y haz commits atómicos siguiendo la convencion.
