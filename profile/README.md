@@ -1,6 +1,5 @@
 <p align="center">
-  <!-- Reemplazá el link del src con la URL directa al logo de GamaByte -->
-  <img src="https://via.placeholder.com/150" alt="GamaByte Logo" width="150" />
+  <img src="https://avatars.githubusercontent.com/u/295903905?s=150&v=4" alt="GamaByte Logo" width="150" />
 </p>
 
 <h1 align="center">GamaByte</h1>
